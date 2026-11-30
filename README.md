@@ -1,8 +1,8 @@
 ## Hi, I'm Vinayak
 
-I'm a Data Science master's student at Brown University's [Data Science Institute](https://dsi.brown.edu/), and I previously worked at Accenture. I build machine-learning and LLM systems that show their work.
+I'm a Data Science master's student at Brown University's [Data Science Institute](https://dsi.brown.edu/), and I previously worked at Accenture. I build machine-learning and LLM systems that show their work. Case studies, with every figure linked to its source: **[vinayakmokashi.github.io](https://vinayakmokashi.github.io)**.
 
-**Looking for Data Scientist and AI/ML Engineer roles.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/vinayak-mokashi-36b1b1214/) or email: [vinayakmokashi305@gmail.com](mailto:vinayakmokashi305@gmail.com) or [vinayak_mokashi@brown.edu](mailto:vinayak_mokashi@brown.edu).
+**Open to Summer 2027 internships, and full-time roles from January 2028, in AI engineering, ML engineering and data science.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/vinayak-mokashi-36b1b1214/) or email: [vinayakmokashi305@gmail.com](mailto:vinayakmokashi305@gmail.com) or [vinayak_mokashi@brown.edu](mailto:vinayak_mokashi@brown.edu).
 
 **Tools I use most:**
 
@@ -18,12 +18,12 @@ I'm a Data Science master's student at Brown University's [Data Science Institut
 | Project | What it is |
 |:--|:--|
 | **[Filings Research Copilot](https://github.com/VinayakMokashi/filings-research-copilot)** | An agentic research copilot for SEC 10-K and 10-Q filings. Every claim is cited to the page or query it came from, and every reported number on FinanceBench comes with a 95% confidence interval. Live on Google Cloud: [demo](https://ui-499690143794.asia-south1.run.app) · [project page](https://vinayakmokashi.github.io/filings-research-copilot/)<br><sub>LangGraph · Qdrant · Text-to-SQL · MCP · Cloud Run · Terraform</sub> |
-| **[Lug to Lug](https://github.com/VinayakMokashi/lug-to-lug)** | A true-to-scale watch try-on (in progress). The watch you already wear becomes the ruler for your wrist, and every render reports its own sizing error. [Project page](https://vinayakmokashi.github.io/lug-to-lug/)<br><sub>Computer vision · MediaPipe · Next.js · Cloud Run · Terraform</sub> |
+| **[Lug to Lug](https://github.com/VinayakMokashi/lug-to-lug)** | A true-to-scale watch try-on (in progress) that will use the watch you already wear as the ruler for your wrist. Built so far: the foundations and a deployment skeleton; sizing isn't measured yet.<br><sub>Computer vision · Next.js · FastAPI · Cloud Run · Terraform</sub> |
 | **[Text2SQL Analyst](https://github.com/VinayakMokashi/text2sql-analyst)** | Ask a database a question in plain English and get an answer, a short analysis and a chart, with the generated SQL one click away. Runs entirely on free, open-weight models. [Live demo](https://text2sql-analyst-88gmykwbxbueyfjt6db6px.streamlit.app/)<br><sub>Retrieval-augmented Text-to-SQL · Groq / Ollama · ChromaDB · SQLite · Streamlit</sub> |
-| **[Retail Pricing Agent](https://github.com/VinayakMokashi/retail-pricing-agent)** | An LLM pricing agent built in six measured stages: from a prompt-only baseline, through RAG, tools and a self-correcting LangGraph agent, to a validated agent where the model chooses a price and code enforces every pricing rule.<br><sub>LangChain · LangGraph · RAG · Self-RAG · LLM-as-a-judge · structured output</sub> |
+| **[Retail Pricing Agent](https://github.com/VinayakMokashi/retail-pricing-agent)** | An LLM pricing agent built in six measured stages: from a prompt-only baseline, through RAG, tools and a self-correcting LangGraph agent, to a validated agent where the model chooses a price and code enforces the hard pricing rules.<br><sub>LangChain · LangGraph · RAG · Self-RAG · LLM-as-a-judge · structured output</sub> |
 | **[Season or Change?](https://github.com/VinayakMokashi/season-or-change)** | An independent study of change-aware contrastive learning (CACo, CVPR 2023) for satellite imagery. It reproduces the paper's ablation, then finds no measurable gain from change-awareness at small scale. Team project for Brown's CSCI 1470 Deep Learning.<br><sub>PyTorch · self-supervised learning · remote sensing</sub> |
-| **[Animal Shelter Outcome Prediction](https://github.com/VinayakMokashi/shelter-outcome-prediction)** | Predicts what will happen to a cat or dog using only what is known at intake (135k records, six imbalanced outcomes). Tuned XGBoost roughly triples the baseline's macro-F2. Final project for Brown's DATA 1030.<br><sub>scikit-learn · XGBoost · SHAP</sub> |
-| **[Information Verifier](https://github.com/VinayakMokashi/information-verifier)** | Fact-checks a WhatsApp forward, screenshot, voice note or video link in Hindi, Marathi, Tamil, Bengali or English. It checks vetted fact-checkers first and labels anything that comes from the open web. Runs as a web app and a Telegram bot.<br><sub>Claude · FastAPI · speech-to-text · OCR · SQLite</sub> |
+| **[Animal Shelter Outcome Prediction](https://github.com/VinayakMokashi/shelter-outcome-prediction)** | Predicts what will happen to a cat or dog from what is known at intake: six imbalanced outcomes, four model families tuned against an always-adoption baseline over five seeds. Final project for Brown's DATA 1030.<br><sub>scikit-learn · XGBoost · SHAP</sub> |
+| **[Information Verifier](https://github.com/VinayakMokashi/information-verifier)** | Fact-checks a WhatsApp forward, screenshot, voice note or video link. It checks vetted fact-checkers first and labels anything that comes from the open web. Runs as a web app and a Telegram bot.<br><sub>Claude · FastAPI · speech-to-text · OCR · SQLite</sub> |
 
 ### LLM engineering series
 
@@ -33,7 +33,7 @@ Runnable, step-by-step repos that build up LLM engineering from the ground up.
 - **Prompting:** [prompt-engineering-techniques](https://github.com/VinayakMokashi/prompt-engineering-techniques) (few-shot, chain-of-thought, self-consistency, structured output)
 - **Retrieval (RAG):** [rag-embeddings-basics](https://github.com/VinayakMokashi/rag-embeddings-basics) → [rag-ragas-evaluation](https://github.com/VinayakMokashi/rag-ragas-evaluation) → [rag-advanced-techniques](https://github.com/VinayakMokashi/rag-advanced-techniques) (chunking, reranking, HyDE, agentic RAG) · [inventory-rag-agent](https://github.com/VinayakMokashi/inventory-rag-agent) (policy PDFs, live SQL and a calculator in one agent)
 - **Agents:** [llm-tool-calling](https://github.com/VinayakMokashi/llm-tool-calling) (tool loops and an MCP server) · [agentic-patterns-from-scratch](https://github.com/VinayakMokashi/agentic-patterns-from-scratch) (Tool Use and ReAct, no framework) · [langgraph-workflows](https://github.com/VinayakMokashi/langgraph-workflows) · [llm-agent-memory](https://github.com/VinayakMokashi/llm-agent-memory) (short-term, semantic, episodic and long-term memory)
-- **Evaluation:** [llm-agent-evals](https://github.com/VinayakMokashi/llm-agent-evals) (LLM-as-a-judge validated against human labels, RAG, tool-use and planning evals, a 50-task benchmark)
+- **Evaluation:** [llm-agent-evals](https://github.com/VinayakMokashi/llm-agent-evals) (an LLM judge spot-checked against human labels, RAG, tool-use and planning evals, a 50-task benchmark)
 - **Fine-tuning:** [finetuning-part1](https://github.com/VinayakMokashi/finetuning-part1) (sentence embeddings and a BERT classifier) · [finetuning-part2](https://github.com/VinayakMokashi/finetuning-part2) (LoRA from the SVD up, instruction tuning)
 - **Speed and cost:** [llm-inference-optimization](https://github.com/VinayakMokashi/llm-inference-optimization) (distillation, caching, quantization, KV caching, speculative decoding, model cascades)
 
@@ -65,6 +65,7 @@ Runnable, step-by-step repos that build up LLM engineering from the ground up.
 
 - [pawlock](https://github.com/VinayakMokashi/pawlock): locks the keyboard and trackpad when a cat walks on them, with installers for Windows, macOS and Linux
 - [tokenlens](https://github.com/VinayakMokashi/tokenlens): shows what your Claude Code sessions cost, and why
+- [VinayakMokashi.github.io](https://github.com/VinayakMokashi/VinayakMokashi.github.io): the source of my portfolio site (Astro), where every figure opens an evidence card linked to its source file and commit
 - [deep-work-tracker](https://github.com/VinayakMokashi/deep-work-tracker): an Excel deep-work log where you type one number a day and formulas fill in streaks, weekly and monthly totals and charts (built with openpyxl)
 - [lecture-notes-creator](https://github.com/VinayakMokashi/lecture-notes-creator): turns a lecture recording and its slides into detailed study notes (Whisper and Claude)
 - [backing-tracks](https://github.com/VinayakMokashi/backing-tracks): turns a YouTube or Instagram song into a karaoke backing track in your key and tempo (Demucs vocal removal, pitch-shifting and time-stretching)
