@@ -42,6 +42,7 @@ Runnable, step-by-step repos that build up LLM engineering from the ground up.
 | Project | Methods |
 |:--|:--|
 | [brain-tumor-detection-localization](https://github.com/VinayakMokashi/brain-tumor-detection-localization) | ResNet50 detection and ResUNet segmentation of brain tumors in MRI scans |
+| [diabetic-retinopathy-detection](https://github.com/VinayakMokashi/diabetic-retinopathy-detection) | EfficientNet-B0 grading of diabetic retinopathy (ICDR 0–4) from fundus photographs, with a patient-level split, kappa-tuned thresholds and Grad-CAM |
 | [movie-matchmaker](https://github.com/VinayakMokashi/movie-matchmaker) | Item-based collaborative filtering on MovieLens 100K |
 | [retail-customer-segmentation](https://github.com/VinayakMokashi/retail-customer-segmentation) | K-means on autoencoder- and PCA-reduced purchase behaviour |
 | [kidney-disease-detection](https://github.com/VinayakMokashi/kidney-disease-detection) | Feature selection and a comparison of classifiers on clinical data |
