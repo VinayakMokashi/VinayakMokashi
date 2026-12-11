@@ -73,3 +73,4 @@ Runnable, step-by-step repos that build up LLM engineering from the ground up.
 - [backing-tracks](https://github.com/VinayakMokashi/backing-tracks): turns a YouTube or Instagram song into a karaoke backing track in your key and tempo (Demucs vocal removal, pitch-shifting and time-stretching)
 - [resume-analyzer-app](https://github.com/VinayakMokashi/resume-analyzer-app): scores a resume against a job description (Groq, Streamlit, AWS)
 - [cheese-podcast-pipeline](https://github.com/VinayakMokashi/cheese-podcast-pipeline): a containerized transcribe, generate, translate and synthesize pipeline on Google Cloud
+- [cheese-rag](https://github.com/VinayakMokashi/cheese-rag): answers questions about 11 cheese books with retrieval-augmented generation, built on a course tutorial, plus my experiments on retrieval misses, hallucination, chunking and agent tool choice (ChromaDB, Gemini on Vertex AI)
