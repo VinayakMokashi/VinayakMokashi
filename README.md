@@ -23,7 +23,6 @@ I'm a Data Science master's student at Brown University's [Data Science Institut
 | **[Retail Pricing Agent](https://github.com/VinayakMokashi/retail-pricing-agent)** | An LLM pricing agent built in six measured stages: from a prompt-only baseline, through RAG, tools and a self-correcting LangGraph agent, to a validated agent where the model chooses a price and code enforces the hard pricing rules.<br><sub>LangChain · LangGraph · RAG · Self-RAG · LLM-as-a-judge · structured output</sub> |
 | **[Season or Change?](https://github.com/VinayakMokashi/season-or-change)** | An independent study of change-aware contrastive learning (CACo, CVPR 2023) for satellite imagery. It reproduces the paper's ablation, then finds no measurable gain from change-awareness at small scale. Team project for Brown's CSCI 1470 Deep Learning.<br><sub>PyTorch · self-supervised learning · remote sensing</sub> |
 | **[Animal Shelter Outcome Prediction](https://github.com/VinayakMokashi/shelter-outcome-prediction)** | Predicts what will happen to a cat or dog from what is known at intake: six imbalanced outcomes, four model families tuned against an always-adoption baseline over five seeds. Final project for Brown's DATA 1030.<br><sub>scikit-learn · XGBoost · SHAP</sub> |
-| **[Information Verifier](https://github.com/VinayakMokashi/information-verifier)** | Fact-checks a WhatsApp forward, screenshot, voice note or video link. It checks vetted fact-checkers first and labels anything that comes from the open web. Runs as a web app and a Telegram bot.<br><sub>Claude · FastAPI · speech-to-text · OCR · SQLite</sub> |
 
 ### LLM engineering series
 
@@ -65,6 +64,7 @@ Runnable, step-by-step repos that build up LLM engineering from the ground up.
 
 ### Tools and side projects
 
+- [information-verifier](https://github.com/VinayakMokashi/information-verifier): fact-checks a WhatsApp forward, screenshot, voice note or video link, checking vetted fact-checkers first and labeling anything from the open web; runs as a web app and a Telegram bot (Claude, FastAPI, OCR and speech-to-text)
 - [pawlock](https://github.com/VinayakMokashi/pawlock): locks the keyboard and trackpad when a cat walks on them, with installers for Windows, macOS and Linux
 - [tokenlens](https://github.com/VinayakMokashi/tokenlens): shows what your Claude Code sessions cost, and why
 - [VinayakMokashi.github.io](https://github.com/VinayakMokashi/VinayakMokashi.github.io): the source of my portfolio site (Astro), where every figure opens an evidence card linked to its source file and commit
