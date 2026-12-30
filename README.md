@@ -65,6 +65,7 @@ Runnable, step-by-step repos that build up LLM engineering from the ground up.
 ### Tools and side projects
 
 - [information-verifier](https://github.com/VinayakMokashi/information-verifier): fact-checks a WhatsApp forward, screenshot, voice note or video link, checking vetted fact-checkers first and labeling anything from the open web; runs as a web app and a Telegram bot (Claude, FastAPI, OCR and speech-to-text)
+- [supportorbit](https://github.com/VinayakMokashi/supportorbit): a customer support agent (in progress) with cited answers, MCP tools, memory that follows a customer from chat to email and handoff to a human, built one tested step at a time on made-up company data (Claude API, pytest)
 - [pawlock](https://github.com/VinayakMokashi/pawlock): locks the keyboard and trackpad when a cat walks on them, with installers for Windows, macOS and Linux
 - [tokenlens](https://github.com/VinayakMokashi/tokenlens): shows what your Claude Code sessions cost, and why
 - [VinayakMokashi.github.io](https://github.com/VinayakMokashi/VinayakMokashi.github.io): the source of my portfolio site (Astro), where every figure opens an evidence card linked to its source file and commit
@@ -73,7 +74,7 @@ Runnable, step-by-step repos that build up LLM engineering from the ground up.
 - [backing-tracks](https://github.com/VinayakMokashi/backing-tracks): turns a YouTube or Instagram song into a karaoke backing track in your key and tempo (Demucs vocal removal, pitch-shifting and time-stretching)
 - [resume-analyzer-app](https://github.com/VinayakMokashi/resume-analyzer-app): scores a resume against a job description (Groq, Streamlit, AWS)
 - [cheese-podcast-pipeline](https://github.com/VinayakMokashi/cheese-podcast-pipeline): a containerized transcribe, generate, translate and synthesize pipeline on Google Cloud
-- [cheese-rag](https://github.com/VinayakMokashi/cheese-rag): answers questions about 11 cheese books with retrieval-augmented generation, built on a course tutorial, plus my experiments on retrieval misses, hallucination, chunking and agent tool choice (ChromaDB, Gemini on Vertex AI)
+- [cheese-rag-app](https://github.com/VinayakMokashi/cheese-rag-app): answers questions about 11 cheese books with retrieval-augmented generation, built on a course tutorial, plus my experiments on retrieval misses, hallucination, chunking and agent tool choice (ChromaDB, Gemini on Vertex AI)
 - [cheese-agents](https://github.com/VinayakMokashi/cheese-agents): three LLM agent notebooks adapted from a course to run on Cerebras gpt-oss-120b: a multi-agent quiz guild, a travel planner with guardrails and a newsletter harness, plus my findings (OpenAI Agents SDK, Microsoft Agent Framework)
 - [cheese-agent-harness](https://github.com/VinayakMokashi/cheese-agent-harness): an agent harness for a cheese-shop assistant, adapted from a course tutorial to run on Cerebras gpt-oss-120b: context engineering, guarded workflows with human review, skills, agent systems and evaluation, plus my findings
 - [google-adk-agents](https://github.com/VinayakMokashi/google-adk-agents): a course tutorial on Google's Agent Development Kit, updated for ADK 2.x with Gemini on Vertex AI: sequential agents, LiteLLM, MCP tools, a FastAPI service, custom agents and RAG, plus my findings
