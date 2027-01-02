@@ -65,7 +65,7 @@ Runnable, step-by-step repos that build up LLM engineering from the ground up.
 ### Tools and side projects
 
 - [information-verifier](https://github.com/VinayakMokashi/information-verifier): fact-checks a WhatsApp forward, screenshot, voice note or video link, checking vetted fact-checkers first and labeling anything from the open web; runs as a web app and a Telegram bot (Claude, FastAPI, OCR and speech-to-text)
-- [supportorbit](https://github.com/VinayakMokashi/supportorbit): a customer support agent (in progress) with cited answers, MCP tools, memory that follows a customer from chat to email and handoff to a human, built one tested step at a time on made-up company data (Claude API, pytest)
+- [supportorbit](https://github.com/VinayakMokashi/supportorbit): a customer support agent (in progress) with cited answers, MCP tools, guardrails, memory that follows a customer from chat to email and handoff to a human, built one tested step at a time on made-up company data (Claude API, pytest)
 - [pawlock](https://github.com/VinayakMokashi/pawlock): locks the keyboard and trackpad when a cat walks on them, with installers for Windows, macOS and Linux
 - [tokenlens](https://github.com/VinayakMokashi/tokenlens): shows what your Claude Code sessions cost, and why
 - [VinayakMokashi.github.io](https://github.com/VinayakMokashi/VinayakMokashi.github.io): the source of my portfolio site (Astro), where every figure opens an evidence card linked to its source file and commit
